@@ -1,7 +1,9 @@
 Welcome to the Predicting-user-s-university-and-city-using-ego-graphs wiki!
 ## Заголовок
 текст
-## Заголовок
+## Сбор данных
+текст
+## Визуализация данных
 текст
 ## Создание модели для прогнозирования
 After collecting the data, we moved on to creating and training the model. To do this, the following steps were performed:

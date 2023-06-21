@@ -26,23 +26,20 @@ _**Надо упомянуть, что мы прогнозируем тольк�
 текст
 ## Создание модели для прогнозирования
 After collecting the data, we moved on to creating and training the model. To do this, the following steps were performed:
-1. Loading data from a data file using pandas and saving them to the data variable.
-1. Deleting the "User ID" and "Name" columns, as they do not affect the forecast of the city.
-1. Filling in the missing values in the columns "Sex", "Date of Birth", "City", "University" and "Friends" with the most common values.
-1. Data separation into attributes (X) and target variable (y). The attributes are represented by all columns except "City", and the target variable is the "City" column.
-1. Converting categorical features to numeric ones using one-hot encoding using the pd.get_dummies() function.
-1. Splitting the data into a training sample (X_train, y_train) and a test sample (X_test, y_test) using the train_test_split() function. The test sample is 20% of the original data.
-1. Processing of the "Friends" variable to create ego graph features. In this code, the value in the "Friends" column is divided by commas, each element is converted into an integer and stored in the friends variable.
-1.Creating an empty list of egograph_features, which will contain signs of ego graphs for each user.
-For each user's friend list, the following happens:
-
-> * From the original data set, only those records that are contained in the friends list (ego_graph) are selected.
-> * The number of each city in the selected ego graph (ego_city_counts) is calculated.
-> * Ego graph features are created for each city and added to the egograph_features list.
-> * Creating a DataFrame egograph_df from the egograph_features list containing the attributes of ego graphs.
-
-1. Combining the features of ego graphs with the original features of the training and test samples (X_train and X_test, respectively) using the pd.concat() function.
-1. Creating and training a random forest model (RandomForestClassifier) with 100 trees and a fixed seed (random_state=42).
-1. Predicting a city for a test sample (X_test) using the model's predict() method.
-1. Evaluating the accuracy of the model using the accuracy_score() function, comparing the predicted values of y_pred with the actual values of y_test.
-1. Displaying the accuracy of the model on the screen using the print() function.
+1. Загрузка данных из файла "результаты (2).xlsx" с помощью библиотеки pandas и сохранение их в переменную data.
+1. Удаление столбцов "User ID" и "Name", так как они не влияют на прогноз города.
+1. Заполнение пропущенных значений в столбцах "Sex", "Date of Birth", "City", "University" и "Friends" наиболее часто встречающимися значениями.
+1. Разделение данных на признаки (X) и целевую переменную (y). Признаки представлены всеми столбцами, кроме "City", а целевая переменная - столбец "City".
+1. Преобразование категориальных признаков в числовые с помощью one-hot encoding с помощью функции pd.get_dummies().
+1. Разделение данных на обучающую выборку (X_train, y_train) и тестовую выборку (X_test, y_test) с помощью функции train_test_split(). Тестовая выборка составляет 20% от исходных данных.
+1. Обработка переменной "Friends" для создания признаков эго-графов.
+1. Создание пустого списка egograph_features, который будет содержать признаки эго-графов для каждого пользователя.
+1. Для каждого списка друзей пользователя происходит следующее:
+* 1. Из исходного набора данных data выбираются только те записи, которые содержатся в списке друзей (ego_graph).
+* 1. Подсчитывается количество каждого города в выбранном эго-графе (ego_city_counts).
+* 1. Создаются признаки эго-графов для каждого города и добавляются в список egograph_features.
+* 1. Создание DataFrame egograph_df из списка egograph_features, содержащего признаки эго-графов.
+10. Объединение признаков эго-графов с исходными признаками обучающей и тестовой выборок (X_train и X_test соответственно) с помощью функции pd.concat().
+11. Создание и обучение модели случайного леса (RandomForestClassifier) с 100 деревьями и фиксированным seed (random_state=42).
+12. Прогнозирование города для тестовой выборки (X_test) с помощью метода predict() модели.
+13. Оценка точности модели с помощью функции accuracy_score(), сравнивая предсказанные значения y_pred с фактическими значениями y_test.

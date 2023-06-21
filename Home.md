@@ -1,5 +1,9 @@
 Welcome to the Predicting-user-s-university-and-city-using-ego-graphs wiki!
-## Creating a model for forecasting
+## Заголовок
+текст
+## Заголовок
+текст
+## Создание модели для прогнозирования
 After collecting the data, we moved on to creating and training the model. To do this, the following steps were performed:
 1. Loading data from a data file using pandas and saving them to the data variable.
 1. Deleting the "User ID" and "Name" columns, as they do not affect the forecast of the city.

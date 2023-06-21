@@ -15,7 +15,6 @@ _**Надо упомянуть, что мы прогнозируем тольк�
 ![image](https://github.com/oamolotkova/Predicting-user-s-university-and-city-using-ego-graphs/assets/94753963/c633d429-0b5f-4efd-97e3-d220ffa12dba)
 ![image](https://github.com/oamolotkova/Predicting-user-s-university-and-city-using-ego-graphs/assets/94753963/164ae33c-4f70-4b73-b304-7456da373e0a)
 
-<button class="image-tag" ><img class="inner"src="/github.com/oamolotkova/Predicting-user-s-university-and-city-using-ego-graphs/assets/94753963/c633d429-0b5f-4efd-97e3-d220ffa12dba" width="85%"></button>
 
 ## Визуализация данных
 текст

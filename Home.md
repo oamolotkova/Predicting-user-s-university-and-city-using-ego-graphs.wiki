@@ -104,3 +104,5 @@ Average Degree: 3.112
 13. Оценка точности модели с помощью функции accuracy_score(), сравнивая предсказанные значения y_pred с фактическими значениями y_test.
 
 ![Screenshot_1](https://github.com/oamolotkova/Predicting-user-s-university-and-city-using-ego-graphs/assets/94753963/596f9d78-6434-45e2-a1ab-b6bf700dcef4)
+
+## Оценка модели

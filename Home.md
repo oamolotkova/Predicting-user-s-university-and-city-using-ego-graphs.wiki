@@ -43,7 +43,8 @@
 
 Основные пользователи были взяты из групп НИУ ВШЭ во ВКонтакте, а именно [Пермь](https://vk.com/hsestudents) и [СПб](https://vk.com/hse_spb). Далее для этих пользователей собиралась информация по друзьям и связям, а также для пользователей выгружались параметры. Итоговые файлы с данными представлен в двух файлах: первый - с вершинами графа (пользователями), второй - со связями.
 
-![image](https://github.com/oamolotkova/Predicting-user-s-university-and-city-using-ego-graphs/assets/94753963/c633d429-0b5f-4efd-97e3-d220ffa12dba)
+![image](https://github.com/oamolotkova/Predicting-user-s-university-and-city-using-ego-graphs/assets/94753963/83bedf98-c045-499c-aff3-e1445bcb4d8a)
+
 ![image](https://github.com/oamolotkova/Predicting-user-s-university-and-city-using-ego-graphs/assets/94753963/164ae33c-4f70-4b73-b304-7456da373e0a)
 
 
